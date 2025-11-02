@@ -1,12 +1,9 @@
-import { AuthPage } from "@refinedev/antd";
+import { SignIn } from "@clerk/clerk-react";
 
 export const Login = () => {
   return (
-    <AuthPage
-      type="login"
-      formProps={{
-        initialValues: { email: "demo@refine.dev", password: "demodemo" },
-      }}
-    />
+    <div style={{ display: "grid", placeItems: "center", minHeight: "100vh" }}>
+      <SignIn afterSignInUrl="/" />
+    </div>
   );
 };

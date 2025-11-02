@@ -22,11 +22,61 @@
     <title>
       Refine - Build your React-based CRUD applications, without constraints.
     </title>
+
+    <!-- ✅ FullCalendar CSS (CDN, version-pinned for stability) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fullcalendar/core@6.1.15/index.global.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fullcalendar/daygrid@6.1.15/index.global.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fullcalendar/timegrid@6.1.15/index.global.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fullcalendar/list@6.1.15/index.global.min.css"
+    />
+
+    <!-- Optional: small aesthetic tweaks for calendar appearance -->
+    <style>
+      /* Rounded event blocks + softer colors */
+      .fc .fc-event {
+        border-radius: 6px !important;
+        font-size: 0.85rem;
+        padding: 2px 4px;
+      }
+
+      /* Match Ant Design dashboard look */
+      .fc .fc-toolbar-title {
+        font-weight: 600;
+        font-size: 1.05rem;
+      }
+
+      .fc-theme-standard .fc-scrollgrid {
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .fc-daygrid-day {
+        transition: background 0.2s ease;
+      }
+
+      .fc-daygrid-day:hover {
+        background: rgba(0, 0, 0, 0.03);
+      }
+    </style>
   </head>
+
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
     <script type="module" src="/src/index.tsx"></script>
+
     <!--
       This HTML file is a template.
       If you open it directly in the browser, you will see an empty page.
@@ -34,7 +84,7 @@
       You can add webfonts, meta tags, or analytics to this file.
       The build step will place the bundled scripts into the <body> tag.
 
-      To begin the development, run `npm dev` or `yarn start`.
+      To begin the development, run `npm run dev` or `yarn start`.
       To create a production bundle, use `npm run build` or `yarn build`.
     -->
   </body>

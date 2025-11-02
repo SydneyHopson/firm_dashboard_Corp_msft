@@ -1,5 +1,9 @@
-import { AuthPage } from "@refinedev/antd";
+import { SignUp } from "@clerk/clerk-react";
 
 export const Register = () => {
-  return <AuthPage type="register" />;
+  return (
+    <div style={{ display: "grid", placeItems: "center", minHeight: "100vh" }}>
+      <SignUp afterSignUpUrl="/" />
+    </div>
+  );
 };
